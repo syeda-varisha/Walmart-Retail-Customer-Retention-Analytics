@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project focuses on analyzing customer behaviour, identifying churn patterns, evaluating repeat purchases, and understanding customer lifetime value (CLV) to support effective customer retention strategies.
+This project focuses on analyzing customer behaviour, identifying churn patterns, evaluating repeat purchases, and understanding Customer Lifetime Value (CLV) to support effective customer retention strategies.
 
 An interactive Power BI dashboard was developed using customer demographics, transaction records, loyalty program data, and store performance information. The analysis helps identify customer retention challenges, purchasing patterns, and opportunities to improve customer engagement.
 
@@ -50,20 +50,13 @@ An interactive Power BI dashboard was developed using customer demographics, tra
 The analysis highlighted the following key findings:
 
 - **Customer Churn:** The dashboard reported a churn rate of **49.67%**, indicating a significant customer retention challenge.
-
 - **Repeat Purchases:** Identified **251 repeat customers**, highlighting opportunities to encourage more customers to make repeat purchases.
-
 - **Customer Lifetime Value:** The reported CLV KPI was **487.71**, providing an overview of customer value.
-
-- **Loyalty Program:** Loyalty tiers and promotions were not strongly influencing customer spending, indicating a need for more effective customer engagement strategies.
-
+- **Loyalty Program:** The analysis highlighted opportunities to improve loyalty engagement and encourage repeat purchases.
 - **Store Performance:** Average transaction values varied across store types, while certain store types showed higher churn rates.
-
 - **Sales Channels:** Online and in-store sales performance was almost identical, with only a marginal difference in channel performance.
 
 ## Business Recommendations
-
-Based on the dashboard findings, the following recommendations were identified:
 
 1. **Customer Retention Strategy:** Prioritize high-CLV and repeat customers for targeted retention campaigns. Encourage high-value one-time customers to make repeat purchases through personalized offers.
 
@@ -73,21 +66,17 @@ Based on the dashboard findings, the following recommendations were identified:
 
 ## Dashboard Preview
 
-### Customer Churn & Retention
-![Churn Analysis](Dashboard-Screenshots/churn-analysis.png)
+### 1. Customer Churn Analysis
+![Churn Analysis](Dashboard-Screenshots/01-churn-analysis.png)
 
-### Loyalty & Promotion Analysis
-![Loyalty Analysis](Dashboard-Screenshots/loyalty-analysis.png)
+### 2. Purchase Behaviour Analysis
+![Purchase Behaviour](Dashboard-Screenshots/02-purchase-behaviour.png)
 
-### Store & Channel Performance
-![Store Performance](Dashboard-Screenshots/store-performance.png)
-
-### Customer Lifetime Value
-![CLV Analysis](Dashboard-Screenshots/clv-analysis.png)
+### 3. Loyalty & Redemption Analysis
+![Loyalty & Redemption](Dashboard-Screenshots/03-loyalty-redemption.png)
 
 ## Project Deliverables
 
 - [View Interactive Power BI Dashboard](https://app.powerbi.com/groups/me/dashboards/c0ee1670-82d2-433f-a053151798e2078e?ctid=96627b24-c72a-471b-af5a-8afcc48e009b&pbi_source=linkShare)
 - DAX measures and formulas documentation.
 - Dashboard screenshots and visual analysis.
-
