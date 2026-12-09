@@ -77,3 +77,7 @@ The analysis highlighted the following key findings:
 - [View Interactive Power BI Dashboard](https://app.powerbi.com/groups/me/dashboards/c0ee1670-82d2-433f-a053151798e2078e?ctid=96627b24-c72a-471b-af5a-8afcc48e009b&pbi_source=linkShare)
 - DAX measures and formulas documentation.
 - Dashboard screenshots and visual analysis.
+
+ ## Data Disclaimer
+
+**Note:** The dataset used in this project is provided for dashboard development, learning, and analytical practice purposes. It is not verified or authenticated Walmart business data and should not be considered a representation of actual Walmart customer transactions or business performance. The data was provided for the purpose of creating and demonstrating this Power BI dashboard.
