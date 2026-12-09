@@ -21,6 +21,12 @@ An interactive Power BI dashboard was developed using customer demographics, tra
 - **DAX** – Calculated measures, KPIs, and customer segmentation
 - **Data Modelling** – Table relationships and analytical modelling
 
+## DAX Documentation
+Detailed task-wise DAX formulas and calculations are available here:
+
+- [DAX Formulas](DAX-Measures/DAX-Formulas.md)
+- [Task-wise DAX Explanation](DAX-Measures/Walmart_DAX_Task_explanation.docx)
+
 ## Key Analysis Performed
 
 ### 1. Customer Churn & Retention Analysis
