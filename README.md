@@ -6,6 +6,14 @@ This project focuses on analyzing customer behaviour, identifying churn patterns
 
 An interactive Power BI dashboard was developed using customer demographics, transaction records, loyalty program data, and store performance information. The analysis helps identify customer retention challenges, purchasing patterns, and opportunities to improve customer engagement.
 
+## Dashboard Preview
+
+![Churn Analysis](01-churn-analysis.png)
+
+![Purchase Behaviour](02-purchase-behaviour.png)
+
+![Loyalty & Redemption](03-loyalty-redemption.png)
+
 ## Tools & Technologies
 
 - **Power BI** – Interactive dashboards and data visualization
@@ -63,17 +71,6 @@ The analysis highlighted the following key findings:
 2. **Channel Performance Optimization:** Identify channels with higher churn rates and lower average spending. Improve customer experience and focus on better-performing channels.
 
 3. **Loyalty Program Enhancement:** Strengthen loyalty engagement through tier-based rewards, personalized incentives, and exclusive benefits to encourage repeat purchases.
-
-## Dashboard Preview
-
-### 1. Customer Churn Analysis
-![Churn Analysis](Dashboard-Screenshots/01-churn-analysis.png)
-
-### 2. Purchase Behaviour Analysis
-![Purchase Behaviour](Dashboard-Screenshots/02-purchase-behaviour.png)
-
-### 3. Loyalty & Redemption Analysis
-![Loyalty & Redemption](Dashboard-Screenshots/03-loyalty-redemption.png)
 
 ## Project Deliverables
 
